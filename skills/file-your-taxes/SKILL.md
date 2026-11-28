@@ -81,7 +81,8 @@ When the answer is `filing_session_ready`, give the user the `filingSessionUrl` 
 You never sign, file or pay for the user. If the link expires or is left unfinished, start a new session and send the
 same packet to get a fresh link.
 
-Follow the instructions in each Terminal Tax response; they are current for the service.
+Each Terminal Tax response lists what the return still needs; ask the user for those facts, then send the packet
+again.
 
 ## 6. Calling Terminal Tax
 
