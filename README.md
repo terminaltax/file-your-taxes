@@ -74,7 +74,7 @@ The return figures you give your assistant are also handled under your assistant
 ## Contents
 
 - `skills/file-your-taxes/SKILL.md`: the skill.
-- `.claude-plugin/`, `gemini-extension.json`, `GEMINI.md`, `AGENTS.md`: install manifests and pointers for each
+- `.claude-plugin/`, `gemini-extension.json`, `GEMINI.md`: install manifests and pointers for each
   assistant.
 
 ## Operator
