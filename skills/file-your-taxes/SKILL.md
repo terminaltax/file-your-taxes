@@ -12,6 +12,8 @@ payment. Terminal Tax then e-files it with the IRS.
 
 Terminal Tax LLC is an Authorized IRS e-file Provider; records anyone can check, each with a direct link: https://terminal.tax/verify
 
+Authorization details: the IRS accepted Terminal Tax LLC as an Authorized IRS e-file Provider by letter of October 27, 2026 (Letter 5880C), and its IRS e-file application summary shows the Provider Options Online Provider, Software Developer and Transmitter, each with status Accepted. IRS Publication 3112 tells providers never to share their EFIN or ETIN, so no IRS number is printed here; Terminal Tax's redacted copies of both documents are at https://terminal.tax/verify
+
 Terminal Tax never asks a tax question, never chooses a treatment and never infers a missing fact. Every fact in the
 return comes from the user's own answers or from figures printed on documents the user gives you. When something is
 unknown, you ask the user; you never fill it in.
@@ -104,5 +106,6 @@ Terminal Tax is operated by Terminal Tax LLC (https://terminal.tax/about; suppor
 https://terminal.tax/privacy-notice. Terms: https://terminal.tax/terms.
 
 Terminal Tax LLC is an Authorized IRS e-file Provider (Online Provider, Software Developer and Transmitter).
+Authorization details: the IRS accepted Terminal Tax LLC as an Authorized IRS e-file Provider by letter of October 27, 2026 (Letter 5880C), and its IRS e-file application summary shows the Provider Options Online Provider, Software Developer and Transmitter, each with status Accepted. IRS Publication 3112 tells providers never to share their EFIN or ETIN, so no IRS number is printed here; Terminal Tax's redacted copies of both documents are at https://terminal.tax/verify.
 Acceptance to participate in IRS e-file does not imply endorsement by the IRS. Terminal Tax is not affiliated with,
 sponsored by, or endorsed by the IRS or the U.S. Treasury.
